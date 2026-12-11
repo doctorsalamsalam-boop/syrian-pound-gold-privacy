@@ -123,21 +123,27 @@
   <main>
     <section id="arabic" class="card" dir="rtl" lang="ar">
       <h2>سياسة الخصوصية (العربية)</h2>
-      <p class="muted"><strong>آخر تحديث:</strong> 10 ديسمبر 2026 &nbsp;|&nbsp; <strong>المطوّر:</strong> SimplyAI</p>
+      <p class="muted"><strong>آخر تحديث:</strong> 11 ديسمبر 2026 &nbsp;|&nbsp; <strong>المطوّر:</strong> SimplyAI</p>
 
       <p>توضح هذه السياسة كيفية تعامل تطبيق <strong>«سعر الليرة والذهب اليوم»</strong> (<code>ai.simply.syrianpoundtoday</code>) مع البيانات عند استخدامك للتطبيق على أجهزة أندرويد. نلتزم بالشفافية الكاملة بشأن ما يحدث فعلياً داخل التطبيق ولدى مزوّدي الخدمات الخارجيين.</p>
 
       <h3>1. عدم وجود حسابات أو تسجيل مستخدمين</h3>
-      <p>لا يتطلب التطبيق إنشاء حساب أو تسجيل دخول، ولا يجمع اسمك أو بريدك الإلكتروني أو رقم هاتفك أو بياناتك المصرفية أو موقعك الجغرافي الدقيق، ولا يمتلك التطبيق خوادم خاصة بنا لتخزين ملفات شخصية عنك.</p>
+      <p>لا يتطلب التطبيق إنشاء حساب أو تسجيل دخول، ولا يجمع اسمك أو بريدك الإلكتروني أو رقم هاتفك أو بياناتك المصرفية أو موقعك الجغرافي الدقيق، ولا يمتلك التطبيق أي خوادم خاصة أو قاعدة بيانات مستخدمين تابعة للمطوّر.</p>
 
       <h3>2. التفضيلات المحلية والأسعار المخزنة مؤقتاً</h3>
       <p>يحفظ التطبيق تفضيلاتك محلياً على جهازك فقط (باستخدام Android DataStore)، مثل: اللغة المختارة، المظهر (فاتح/داكن/النظام)، فئة الليرة المختارة في محول العملات (جديدة أو قديمة)، إعدادات الإشعارات، وآخر أسعار صرف وذهب موثّقة لعرضها عند انقطاع الاتصال. يمكنك مسح هذه البيانات في أي وقت عبر مسح بيانات التطبيق أو إزالته من جهازك.</p>
 
       <h3>3. اتصالات واجهات أسعار الصرف والذهب والبيانات الشبكية</h3>
-      <p>لتحديث أسعار صرف العملات وأسعار الذهب في دمشق، يتصل جهازك مباشرة عبر HTTPS بمزوّدي بيانات السوق المعتمدين (مثل LiraScope وLiraty عند تفعيلهما). كأي اتصال إنترنت قياسي، يستلم مزوّد الواجهة البرمجية بيانات وصفية تقنية للشبكة مثل عنوان IP الخاص بالاتصال وترويسات HTTP القياسية (مثل User-Agent) وطوابع زمنية للطلب وذلك لغرض تقديم البيانات وحماية الخدمة من إساءة الاستخدام.</p>
+      <p>لتحديث أسعار صرف العملات وأسعار الذهب في دمشق دون خادم وسيط، يتصل جهازك مباشرة عبر اتصال HTTPS مشفّر بالمزوّدين المعتمدين التاليين فقط:</p>
+      <ul>
+        <li><strong>ليرتي (Liraty — <code>liraty.com</code>):</strong> المصدر الأساسي لأسعار الصرف والذهب المحلية في دمشق. وفق سياسة خصوصية ليرتي المنشورة، يسجّل خادم ليرتي بيانات تقنية اعتيادية للطلب (مثل عنوان IP ونوع المتصفح/User-Agent ونقطة النهاية المطلوبة) لأغراض الأمان والإحصاءات الإجمالية؛ ولا يُفترض أن معالجتها مؤقتة/زائلة.</li>
+        <li><strong>Frankfurter API V2 (<code>frankfurter.dev</code>):</strong> يُستخدم حصراً لأسعار الصرف المرجعية العالمية المتقاطعة عند غياب عملات فرعية معينة.</li>
+        <li><strong>Gold-API (<code>gold-api.com</code>):</strong> يُستخدم كخيار احتياطي لحساب السعر الاسترشادي العالمي للأونصة (<code>XAU/USD</code>) عند تعذّر مصدر الذهب المحلي.</li>
+      </ul>
+      <p>كأي اتصال HTTPS مباشر، تستلم خوادم هذه الخدمات بيانات وصفية تقنية قياسية للطلب (مثل عنوان IP وترويسات HTTP وطوابع الوقت). بينما وثّق ليرتي تسجيله التقني القياسي، فإن فترات الاحتفاظ الدقيقة بالسجلات وإجراءات الحذف لدى مزوّدي الطرف الثالث الخارجيين غير منشورة بالكامل ولا تخضع لسيطرة SimplyAI.</p>
 
       <h3>4. الإعلانات (Google AdMob) وموافقة الخصوصية (Google UMP)</h3>
-      <p>عند تفعيل الإعلانات في الإصدارات المصرّح بها، يستخدم التطبيق حزمة <strong>Google Mobile Ads SDK (AdMob)</strong> لعرض إعلانات متوافقة مع السياسات، وحزمة <strong>Google User Messaging Platform (UMP)</strong> لإدارة خيارات الموافقة للمستخدمين في المناطق الخاضعة لقوانين الخصوصية (مثل المنطقة الاقتصادية الأوروبية والمملكة المتحدة وسويسرا). قد تقوم Google وشركاؤها الإعلانيون بجمع ومعالجة بيانات مثل:</p>
+      <p>يستخدم التطبيق حزمة <strong>Google Mobile Ads SDK (الإصدار 24.9.0)</strong> لعرض إعلانات متوافقة مع السياسات، وحزمة <strong>Google User Messaging Platform (UMP الإصدار 4.0.0)</strong> لإدارة خيارات الموافقة للمستخدمين في المناطق الخاضعة لقوانين الخصوصية (مثل المنطقة الاقتصادية الأوروبية والمملكة المتحدة وسويسرا). يمكنك تعديل أو سحب موافقتك في أي وقت من خلال <strong>الإعدادات ← خيارات الخصوصية</strong>. قد تقوم Google وشركاؤها الإعلانيون بجمع ومعالجة بيانات مثل:</p>
       <ul>
         <li>معرّف الإعلانات على أندرويد (Advertising ID) عند السماح بذلك.</li>
         <li>بيانات تقنية عن الجهاز والتطبيق، وتقارير الأعطال والتشخيص، ومعلومات التفاعل مع الإعلانات والوقاية من الاحتيال.</li>
@@ -168,21 +174,27 @@
 
     <section id="english" class="card" dir="ltr" lang="en">
       <h2>Privacy Policy (English)</h2>
-      <p class="muted"><strong>Last Updated:</strong> December 10, 2026 &nbsp;|&nbsp; <strong>Developer:</strong> SimplyAI</p>
+      <p class="muted"><strong>Last Updated:</strong> December 11, 2026 &nbsp;|&nbsp; <strong>Developer:</strong> SimplyAI</p>
 
       <p>This Privacy Policy explains how <strong>سعر الليرة والذهب اليوم (Syrian Pound &amp; Gold Today)</strong> (<code>ai.simply.syrianpoundtoday</code>) handles information on Android devices. We aim to accurately describe both on-device behavior and third-party network/SDK behavior.</p>
 
       <h3>1. No User Accounts or Registration</h3>
-      <p>The app does not require registration or login. SimplyAI does not collect your name, email address, phone number, banking details, or precise GPS location, and we do not operate a custom backend server storing user profiles.</p>
+      <p>The app does not require registration or login. SimplyAI does not collect your name, email address, phone number, banking details, or precise GPS location, and we do not operate a developer-owned user database or custom backend server storing user profiles.</p>
 
       <h3>2. Local Preferences &amp; Cached Market Prices</h3>
       <p>Your preferences (selected language, theme, New/Old SYP converter denomination, optional alert settings) and the latest validated exchange-rate and gold snapshots are stored locally on your device using Android DataStore so the app remains usable offline. You can clear all local data at any time via Android App Settings or by uninstalling the app.</p>
 
       <h3>3. Market Data API Communications &amp; Network Metadata</h3>
-      <p>To refresh Damascus currency and gold prices, your device connects directly over HTTPS to authorized market-data providers (such as LiraScope and Liraty when enabled). As with any standard HTTPS request, those API servers receive technical network metadata including your IP address, standard HTTP headers (such as User-Agent), and request timestamps to deliver responses and enforce rate limits.</p>
+      <p>To refresh Damascus currency and gold prices directly without an intermediary backend, your device sends direct HTTPS requests only to the following data providers:</p>
+      <ul>
+        <li><strong>Liraty (<code>liraty.com</code>):</strong> Primary Damascus currency and local gold data provider. According to Liraty's published privacy policy, its servers log standard technical request metadata (IP address, User-Agent/browser type, and requested endpoint) for security and aggregate statistics; processing should not be assumed to be ephemeral.</li>
+        <li><strong>Frankfurter API V2 (<code>frankfurter.dev</code>):</strong> Used strictly for blended global cross-currency reference rates when individual non-USD currencies are unavailable from the local source.</li>
+        <li><strong>Gold-API (<code>gold-api.com</code>):</strong> Used as a fallback global spot reference (<code>XAU/USD</code>) to compute indicative gold estimates when local gold prices are unavailable.</li>
+      </ul>
+      <p>As with any direct HTTPS request, these third-party servers receive standard network metadata (IP address, HTTP headers, and request timestamps). While Liraty explicitly discloses standard technical server logging, exact server-log retention durations and deletion procedures of independent third-party API operators are not fully published and are outside SimplyAI's control.</p>
 
       <h3>4. Advertising (Google AdMob) &amp; Consent (Google UMP)</h3>
-      <p>When advertising is enabled in authorized builds, the app integrates the <strong>Google Mobile Ads SDK (AdMob)</strong> and <strong>Google User Messaging Platform (UMP)</strong> for privacy consent management where legally required (including the EEA, UK, and Switzerland). Google and its advertising partners may collect and process:</p>
+      <p>The app integrates <strong>Google Mobile Ads SDK (v24.9.0)</strong> and <strong>Google User Messaging Platform (UMP v4.0.0)</strong> for privacy consent management where legally required (including the EEA, UK, and Switzerland). You may review or withdraw consent at any time via <strong>Settings &rarr; Privacy Options</strong>. Google and its advertising partners may collect and process:</p>
       <ul>
         <li>Android Advertising ID (where permitted by user consent and OS settings).</li>
         <li>Device/app technical signals, diagnostics, ad interaction metrics, and fraud-prevention signals.</li>
